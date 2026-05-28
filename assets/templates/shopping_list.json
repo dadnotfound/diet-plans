@@ -1,0 +1,20 @@
+{
+  "shopping_list": {
+    "main_ingredients": [
+      {
+        "name": "食材名称",
+        "amount": "数量",
+        "unit": "单位（克/个/根等）",
+        "category": "分类（肉类/蔬菜/水产等）"
+      }
+    ],
+    "special_seasonings": [
+      "调料名称1",
+      "调料名称2"
+    ],
+    "notes": [
+      "食材购买建议",
+      "保存注意事项"
+    ]
+  }
+}

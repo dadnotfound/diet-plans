@@ -1,0 +1,242 @@
+{
+  "红菜薹": {
+    "optimal_months": [11, 12, 1, 2],
+    "color_category": "深色蔬菜",
+    "vegetable_type": "茎叶类",
+    "special_nutrition": ["维生素C", "胡萝卜素", "钙"],
+    "cooking_tips": "耐储存，打霜后更甜，适合炒制或腌制",
+    "storage_notes": "通风阴凉处可保存1-2周"
+  },
+  "大白菜": {
+    "optimal_months": [12, 1, 2, 3],
+    "color_category": "浅色蔬菜",
+    "vegetable_type": "叶菜类",
+    "special_nutrition": ["维生素C", "维生素K", "膳食纤维"],
+    "cooking_tips": "先焯水再炒，保留脆嫩口感",
+    "storage_notes": "冰箱冷藏可保存1周"
+  },
+  "萝卜": {
+    "optimal_months": [11, 12, 1, 2, 3],
+    "color_category": "浅色蔬菜",
+    "vegetable_type": "根茎类",
+    "special_nutrition": ["维生素C", "淀粉酶", "芥子油"],
+    "cooking_tips": "生食爽脆，炖煮绵软，适合多种烹饪方式",
+    "storage_notes": "阴凉通风处可保存2-3周"
+  },
+  "菠菜": {
+    "optimal_months": [1, 2, 3, 11, 12],
+    "color_category": "深色蔬菜",
+    "vegetable_type": "叶菜类",
+    "special_nutrition": ["铁", "叶酸", "β-胡萝卜素"],
+    "cooking_tips": "焯水去除草酸，保留营养",
+    "storage_notes": "冰箱冷藏可保存3-5天"
+  },
+  "茼蒿": {
+    "optimal_months": [11, 12, 1, 2, 3],
+    "color_category": "深色蔬菜",
+    "vegetable_type": "茎叶类",
+    "special_nutrition": ["维生素A", "钙", "铁"],
+    "cooking_tips": "旺火快炒，保持翠绿和脆嫩",
+    "storage_notes": "冰箱冷藏可保存5-7天"
+  },
+  "芹菜": {
+    "optimal_months": [9, 10, 11, 12, 1, 2],
+    "color_category": "浅色蔬菜",
+    "vegetable_type": "茎叶类",
+    "special_nutrition": ["膳食纤维", "钾", "维生素P"],
+    "cooking_tips": "去筋后炒制，口感更嫩",
+    "storage_notes": "冰箱冷藏可保存1周"
+  },
+  "藜蒿": {
+    "optimal_months": [2, 3, 4],
+    "color_category": "浅色蔬菜",
+    "vegetable_type": "茎叶类",
+    "special_nutrition": ["维生素E", "硒", "膳食纤维"],
+    "cooking_tips": "清香独特，适合清炒或腌制",
+    "storage_notes": "冰箱冷藏可保存3-5天"
+  },
+  "莲藕": {
+    "optimal_months": [9, 10, 11, 12, 1, 2],
+    "color_category": "浅色蔬菜",
+    "vegetable_type": "根茎类",
+    "special_nutrition": ["膳食纤维", "维生素C", "多酚类"],
+    "cooking_tips": "秋藕最粉糯，炖煮更佳",
+    "storage_notes": "阴凉湿润处可保存2-3周"
+  },
+  "春笋": {
+    "optimal_months": [3, 4],
+    "color_category": "浅色蔬菜",
+    "vegetable_type": "茎类",
+    "special_nutrition": ["蛋白质", "氨基酸", "纤维素"],
+    "cooking_tips": "去涩味后清炒或炖汤，鲜嫩可口",
+    "storage_notes": "尽快食用，或焯水后冷冻保存"
+  },
+  "韭菜": {
+    "optimal_months": [2, 3, 4, 9, 10, 11],
+    "color_category": "深色蔬菜",
+    "vegetable_type": "叶菜类",
+    "special_nutrition": ["硫化物", "维生素A", "钙"],
+    "cooking_tips": "韭菜炒蛋经典搭配，鲜香可口",
+    "storage_notes": "冰箱冷藏可保存3-5天"
+  },
+  "蒜薹": {
+    "optimal_months": [3, 4, 5],
+    "color_category": "浅色蔬菜",
+    "vegetable_type": "茎类",
+    "special_nutrition": ["膳食纤维", "维生素A", "维生素C"],
+    "cooking_tips": "先煸炒后炒肉，香味更浓",
+    "storage_notes": "冰箱冷藏可保存1周"
+  },
+  "小白菜": {
+    "optimal_months": [10, 11, 12, 1, 2, 3, 4],
+    "color_category": "浅色蔬菜",
+    "vegetable_type": "叶菜类",
+    "special_nutrition": ["维生素C", "钙", "叶酸"],
+    "cooking_tips": "清炒或煮汤，保持翠绿",
+    "storage_notes": "冰箱冷藏可保存3-5天"
+  },
+  "油麦菜": {
+    "optimal_months": [1, 2, 3, 4, 5, 10, 11, 12],
+    "color_category": "浅色蔬菜",
+    "vegetable_type": "叶菜类",
+    "special_nutrition": ["维生素K", "叶酸", "β-胡萝卜素"],
+    "cooking_tips": "旺火快炒，保持脆嫩",
+    "storage_notes": "冰箱冷藏可保存5-7天"
+  },
+  "生菜": {
+    "optimal_months": [3, 4, 5, 9, 10, 11],
+    "color_category": "浅色蔬菜",
+    "vegetable_type": "叶菜类",
+    "special_nutrition": ["维生素A", "维生素K", "叶酸"],
+    "cooking_tips": "可生食、可清炒、可煮汤",
+    "storage_notes": "冰箱冷藏可保存1周"
+  },
+  "荷兰豆": {
+    "optimal_months": [3, 4, 5],
+    "color_category": "浅色蔬菜",
+    "vegetable_type": "豆荚类",
+    "special_nutrition": ["维生素C", "维生素K", "膳食纤维"],
+    "cooking_tips": "清炒或配菜，保持脆嫩",
+    "storage_notes": "冰箱冷藏可保存3-5天"
+  },
+  "苋菜": {
+    "optimal_months": [5, 6, 7, 8],
+    "color_category": "深色蔬菜",
+    "vegetable_type": "叶菜类",
+    "special_nutrition": ["铁", "钙", "维生素K"],
+    "cooking_tips": "焯水去除草酸，营养更易吸收",
+    "storage_notes": "冰箱冷藏可保存2-3天"
+  },
+  "空心菜": {
+    "optimal_months": [5, 6, 7, 8, 9],
+    "color_category": "深色蔬菜",
+    "vegetable_type": "茎叶类",
+    "special_nutrition": ["钙", "胡萝卜素", "膳食纤维"],
+    "cooking_tips": "旺火快炒，保持脆嫩，不要炒老",
+    "storage_notes": "冰箱冷藏可保存2-3天"
+  },
+  "薯尖": {
+    "optimal_months": [5, 6, 7, 8],
+    "color_category": "深色蔬菜",
+    "vegetable_type": "嫩芽类",
+    "special_nutrition": ["蛋白质", "维生素E", "硒"],
+    "cooking_tips": "清炒或煮汤，口感嫩滑",
+    "storage_notes": "尽快食用，不宜久存"
+  },
+  "黄瓜": {
+    "optimal_months": [5, 6, 7, 8, 9],
+    "color_category": "浅色蔬菜",
+    "vegetable_type": "瓜果类",
+    "special_nutrition": ["维生素E", "硅", "黄瓜酶"],
+    "cooking_tips": "可生食、可凉拌、可炒制",
+    "storage_notes": "冰箱冷藏可保存5-7天"
+  },
+  "番茄": {
+    "optimal_months": [6, 7, 8, 9],
+    "color_category": "深色蔬菜",
+    "vegetable_type": "茄果类",
+    "special_nutrition": ["番茄红素", "维生素C", "维生素P"],
+    "cooking_tips": "加热后番茄红素更易吸收",
+    "storage_notes": "室温保存，避免冷藏影响风味"
+  },
+  "茄子": {
+    "optimal_months": [6, 7, 8, 9, 10],
+    "color_category": "深色蔬菜",
+    "vegetable_type": "茄果类",
+    "special_nutrition": ["花青素", "膳食纤维", "钾"],
+    "cooking_tips": "吸油，可用盐水浸泡减少吸油量",
+    "storage_notes": "冰箱冷藏可保存1周"
+  },
+  "辣椒": {
+    "optimal_months": [6, 7, 8, 9, 10],
+    "color_category": "深色蔬菜",
+    "vegetable_type": "茄果类",
+    "special_nutrition": ["维生素C", "维生素A", "辣椒素"],
+    "cooking_tips": "可生食、可炒制、可腌制",
+    "storage_notes": "冰箱冷藏可保存1-2周"
+  },
+  "豆角": {
+    "optimal_months": [6, 7, 8, 9],
+    "color_category": "深色蔬菜",
+    "vegetable_type": "豆荚类",
+    "special_nutrition": ["维生素A", "维生素C", "铁"],
+    "cooking_tips": "必须煮熟，避免中毒",
+    "storage_notes": "冰箱冷藏可保存5-7天"
+  },
+  "丝瓜": {
+    "optimal_months": [6, 7, 8, 9],
+    "color_category": "浅色蔬菜",
+    "vegetable_type": "瓜果类",
+    "special_nutrition": ["维生素C", "黏液蛋白", "丝瓜苦味素"],
+    "cooking_tips": "去皮后炒制，保持脆嫩",
+    "storage_notes": "尽快食用，易变黑变质"
+  },
+  "冬瓜": {
+    "optimal_months": [7, 8, 9, 10],
+    "color_category": "浅色蔬菜",
+    "vegetable_type": "瓜果类",
+    "special_nutrition": ["维生素C", "丙醇二酸", "膳食纤维"],
+    "cooking_tips": "去皮去瓤，可炒可煮可炖",
+    "storage_notes": "室温阴凉处可保存2-3周"
+  },
+  "毛豆": {
+    "optimal_months": [8, 9, 10],
+    "color_category": "深色蔬菜",
+    "vegetable_type": "豆类",
+    "special_nutrition": ["蛋白质", "膳食纤维", "维生素K"],
+    "cooking_tips": "水煮或清炒，保持嫩绿",
+    "storage_notes": "带荚冰箱冷藏可保存3-5天"
+  },
+  "藕带": {
+    "optimal_months": [5, 6, 7],
+    "color_category": "浅色蔬菜",
+    "vegetable_type": "茎类",
+    "special_nutrition": ["蛋白质", "维生素C", "天冬氨酸"],
+    "cooking_tips": "脆嫩清香，适合清炒或凉拌",
+    "storage_notes": "尽快食用，不宜久存"
+  },
+  "茭白": {
+    "optimal_months": [9, 10, 11],
+    "color_category": "浅色蔬菜",
+    "vegetable_type": "茎类",
+    "special_nutrition": ["蛋白质", "膳食纤维", "锌"],
+    "cooking_tips": "清炒或炖汤，口感脆嫩",
+    "storage_notes": "冰箱冷藏可保存3-5天"
+  },
+  "花椰菜": {
+    "optimal_months": [10, 11, 12, 1, 2, 3],
+    "color_category": "浅色蔬菜",
+    "vegetable_type": "花菜类",
+    "special_nutrition": ["维生素C", "维生素K", "叶酸"],
+    "cooking_tips": "焯水后清炒，保持脆嫩",
+    "storage_notes": "冰箱冷藏可保存1周"
+  },
+  "胡萝卜": {
+    "optimal_months": [9, 10, 11, 12, 1, 2, 3],
+    "color_category": "深色蔬菜",
+    "vegetable_type": "根茎类",
+    "special_nutrition": ["β-胡萝卜素", "维生素A", "纤维素"],
+    "cooking_tips": "油炒更易吸收β-胡萝卜素",
+    "storage_notes": "阴凉干燥处可保存1-2个月"
+  }
+}

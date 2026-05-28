@@ -1,0 +1,1132 @@
+{
+  "recipes": [
+    {
+      "id": "hb002",
+      "name": "藕带炒肉",
+      "cuisine": "湖北菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "清香",
+        "secondary": ["微辣"],
+        "texture": "脆嫩"
+      },
+      "ingredients": {
+        "main": ["藕带", "猪肉丝"],
+        "secondary": ["青椒", "红椒"],
+        "seasoning": ["蒜", "生抽", "料酒", "盐"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类",
+        "vegetable_type": "茎类",
+        "color_category": "浅色蔬菜"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "肉丝用生抽、料酒腌制；藕带先焯水去除涩味",
+      "difficulty": "简单"
+    },
+    {
+      "id": "hb003",
+      "name": "排骨藕汤",
+      "cuisine": "湖北菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "鲜香",
+        "secondary": ["清淡"],
+        "texture": "软糯"
+      },
+      "ingredients": {
+        "main": ["排骨", "莲藕"],
+        "secondary": ["姜片", "葱段"],
+        "seasoning": ["盐", "胡椒粉"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类",
+        "vegetable_type": "根茎类",
+        "color_category": "浅色蔬菜"
+      },
+      "cooking_pot": "小汤锅",
+      "key_steps": "排骨焯水去腥，藕切块同炖1小时",
+      "difficulty": "简单"
+    },
+    {
+      "id": "hb004",
+      "name": "糖醋藕片",
+      "cuisine": "湖北菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "酸甜",
+        "secondary": ["脆爽"],
+        "texture": "爽脆"
+      },
+      "ingredients": {
+        "main": ["莲藕"],
+        "secondary": ["青椒", "红椒"],
+        "seasoning": ["白糖", "醋", "盐", "淀粉"]
+      },
+      "nutrition_tags": {
+        "protein_source": "植物蛋白",
+        "vegetable_type": "根茎类",
+        "color_category": "浅色蔬菜"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "藕片焯水后糖醋炒制，勾芡亮泽",
+      "difficulty": "简单"
+    },
+    {
+      "id": "hb006",
+      "name": "清蒸武昌鱼",
+      "cuisine": "湖北菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "鲜甜",
+        "secondary": ["清淡"],
+        "texture": "嫩滑"
+      },
+      "ingredients": {
+        "main": ["武昌鱼"],
+        "secondary": ["葱段", "姜片", "香菜"],
+        "seasoning": ["生抽", "料酒", "盐"]
+      },
+      "nutrition_tags": {
+        "protein_source": "鱼类",
+        "vegetable_type": "鱼类",
+        "color_category": "白色肉类"
+      },
+      "cooking_pot": "蒸锅",
+      "key_steps": "鱼身划花，加葱姜清蒸8分钟，淋热油激香",
+      "difficulty": "简单"
+    },
+    {
+      "id": "hb007",
+      "name": "红烧鲫鱼",
+      "cuisine": "湖北菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "咸鲜",
+        "secondary": ["微甜"],
+        "texture": "酥软"
+      },
+      "ingredients": {
+        "main": ["鲫鱼"],
+        "secondary": ["豆腐", "白菜"],
+        "seasoning": ["生抽", "老抽", "糖", "料酒", "葱姜"]
+      },
+      "nutrition_tags": {
+        "protein_source": "鱼类",
+        "vegetable_type": "鱼类",
+        "color_category": "白色肉类"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "鱼两面煎至金黄，加调料红烧20分钟",
+      "difficulty": "简单"
+    },
+    {
+      "id": "hb008",
+      "name": "麻辣鱼块",
+      "cuisine": "湖北菜",
+      "meal_style": ["下酒菜"],
+      "flavor_profile": {
+        "primary": "麻辣",
+        "secondary": ["鲜香"],
+        "texture": "嫩滑"
+      },
+      "ingredients": {
+        "main": ["草鱼"],
+        "secondary": ["豆芽", "藕片"],
+        "seasoning": ["豆瓣酱", "花椒", "辣椒", "蒜"]
+      },
+      "nutrition_tags": {
+        "protein_source": "鱼类",
+        "vegetable_type": "鱼类",
+        "color_category": "白色肉类"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "鱼肉切块用料酒腌制，麻辣爆炒",
+      "difficulty": "中等"
+    },
+    {
+      "id": "hb009",
+      "name": "豆腐鱼头汤",
+      "cuisine": "湖北菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "鲜香",
+        "secondary": ["清淡"],
+        "texture": "嫩滑"
+      },
+      "ingredients": {
+        "main": ["鱼头", "豆腐"],
+        "secondary": ["香菇", "冬笋"],
+        "seasoning": ["盐", "胡椒粉", "料酒", "葱姜"]
+      },
+      "nutrition_tags": {
+        "protein_source": "鱼类+豆类",
+        "vegetable_type": "豆制品",
+        "color_category": "浅色蔬菜"
+      },
+      "cooking_pot": "小汤锅",
+      "key_steps": "鱼头煎制，加豆腐同煮汤白味鲜",
+      "difficulty": "简单"
+    },
+    {
+      "id": "hb010",
+      "name": "葱油鱼",
+      "cuisine": "湖北菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "葱香",
+        "secondary": ["清淡"],
+        "texture": "嫩滑"
+      },
+      "ingredients": {
+        "main": ["鲫鱼"],
+        "secondary": ["葱段"],
+        "seasoning": ["生抽", "料酒", "盐"]
+      },
+      "nutrition_tags": {
+        "protein_source": "鱼类",
+        "vegetable_type": "鱼类",
+        "color_category": "白色肉类"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "鱼煎制后加葱段、调料烧制",
+      "difficulty": "简单"
+    },
+    {
+      "id": "hb011",
+      "name": "洪山菜薹",
+      "cuisine": "湖北菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "清香",
+        "secondary": ["微甜"],
+        "texture": "脆嫩"
+      },
+      "ingredients": {
+        "main": ["洪山菜薹"],
+        "secondary": ["腊肉"],
+        "seasoning": ["蒜", "盐", "生抽"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类",
+        "vegetable_type": "茎叶类",
+        "color_category": "深色蔬菜"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "腊肉煸出油，菜薹快炒保持脆嫩",
+      "difficulty": "简单"
+    },
+    {
+      "id": "hb012",
+      "name": "苋菜",
+      "cuisine": "湖北菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "清香",
+        "secondary": ["微咸"],
+        "texture": "软嫩"
+      },
+      "ingredients": {
+        "main": ["苋菜"],
+        "secondary": ["蒜"],
+        "seasoning": ["盐", "生抽"]
+      },
+      "nutrition_tags": {
+        "protein_source": "植物蛋白",
+        "vegetable_type": "叶菜类",
+        "color_category": "深色蔬菜"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "苋菜焯水去涩，蒜蓉炒制",
+      "difficulty": "简单"
+    },
+    {
+      "id": "hb013",
+      "name": "薯尖",
+      "cuisine": "湖北菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "清香",
+        "secondary": ["微甜"],
+        "texture": "嫩滑"
+      },
+      "ingredients": {
+        "main": ["薯尖"],
+        "secondary": ["蒜"],
+        "seasoning": ["盐", "生抽"]
+      },
+      "nutrition_tags": {
+        "protein_source": "植物蛋白",
+        "vegetable_type": "嫩芽类",
+        "color_category": "深色蔬菜"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "旺火快炒，保持嫩绿脆嫩",
+      "difficulty": "简单"
+    },
+    {
+      "id": "hb014",
+      "name": "藜蒿炒腊肉",
+      "cuisine": "湖北菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "清香",
+        "secondary": ["咸香"],
+        "texture": "脆嫩"
+      },
+      "ingredients": {
+        "main": ["藜蒿", "腊肉"],
+        "secondary": ["蒜"],
+        "seasoning": ["盐", "生抽"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类",
+        "vegetable_type": "茎叶类",
+        "color_category": "浅色蔬菜"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "腊肉煸炒出油，藜蒿快炒保持脆嫩",
+      "difficulty": "简单"
+    },
+    {
+      "id": "hb015",
+      "name": "蒜薹炒肉",
+      "cuisine": "湖北菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "咸香",
+        "secondary": ["微辣"],
+        "texture": "脆嫩"
+      },
+      "ingredients": {
+        "main": ["蒜薹", "猪肉丝"],
+        "secondary": ["红椒"],
+        "seasoning": ["生抽", "料酒", "盐", "蒜"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类",
+        "vegetable_type": "茎类",
+        "color_category": "浅色蔬菜"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "肉丝腌制10分钟，蒜薹先煸炒后炒肉",
+      "difficulty": "简单"
+    },
+    {
+      "id": "hb016",
+      "name": "蒜薹炒腊肉",
+      "cuisine": "湖北菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "咸香",
+        "secondary": ["微辣"],
+        "texture": "脆嫩"
+      },
+      "ingredients": {
+        "main": ["蒜薹", "腊肉"],
+        "secondary": ["红椒"],
+        "seasoning": ["蒜", "生抽", "盐"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类",
+        "vegetable_type": "茎类",
+        "color_category": "浅色蔬菜"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "腊肉煸炒出油，蒜薹快炒保持脆嫩",
+      "difficulty": "简单"
+    },
+    {
+      "id": "hb017",
+      "name": "红烧肉",
+      "cuisine": "湖北菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "咸甜",
+        "secondary": ["醇香"],
+        "texture": "软糯"
+      },
+      "ingredients": {
+        "main": ["五花肉"],
+        "secondary": ["姜片", "葱段"],
+        "seasoning": ["生抽", "老抽", "糖", "料酒"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类",
+        "vegetable_type": "肉类",
+        "color_category": "红色肉类"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "五花肉煸炒出油，加调料小火炖1小时",
+      "difficulty": "中等"
+    },
+    {
+      "id": "hb018",
+      "name": "青椒肉丝",
+      "cuisine": "湖北菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "咸鲜",
+        "secondary": ["微辣"],
+        "texture": "滑嫩"
+      },
+      "ingredients": {
+        "main": ["猪肉丝", "青椒"],
+        "secondary": ["红椒"],
+        "seasoning": ["生抽", "料酒", "盐", "淀粉"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类",
+        "vegetable_type": "瓜果类",
+        "color_category": "浅色蔬菜"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "肉丝用生抽、淀粉腌制，青椒切丝快炒",
+      "difficulty": "简单"
+    },
+    {
+      "id": "hb019",
+      "name": "西红柿鸡蛋",
+      "cuisine": "湖北菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "酸甜",
+        "secondary": ["滑嫩"],
+        "texture": "嫩滑"
+      },
+      "ingredients": {
+        "main": ["西红柿", "鸡蛋"],
+        "secondary": ["葱"],
+        "seasoning": ["盐", "糖", "生抽"]
+      },
+      "nutrition_tags": {
+        "protein_source": "蛋类",
+        "vegetable_type": "茄果类",
+        "color_category": "深色蔬菜"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "鸡蛋炒熟盛出，西红柿炒出汁，回锅混合",
+      "difficulty": "简单"
+    },
+    {
+      "id": "hb020",
+      "name": "麻辣豆腐",
+      "cuisine": "湖北菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "麻辣",
+        "secondary": ["鲜香"],
+        "texture": "嫩滑"
+      },
+      "ingredients": {
+        "main": ["嫩豆腐"],
+        "secondary": ["肉末"],
+        "seasoning": ["豆瓣酱", "花椒", "辣椒", "蒜"]
+      },
+      "nutrition_tags": {
+        "protein_source": "豆类",
+        "vegetable_type": "豆制品",
+        "color_category": "浅色蔬菜"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "豆腐切块焯水，麻辣调料炒香加豆腐炖煮",
+      "difficulty": "中等"
+    },
+    {
+      "id": "hb021",
+      "name": "酸菜鱼",
+      "cuisine": "湖北菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "酸辣",
+        "secondary": ["鲜香"],
+        "texture": "嫩滑"
+      },
+      "ingredients": {
+        "main": ["草鱼", "酸菜"],
+        "secondary": ["粉条"],
+        "seasoning": ["辣椒", "花椒", "姜蒜"]
+      },
+      "nutrition_tags": {
+        "protein_source": "鱼类",
+        "vegetable_type": "鱼类",
+        "color_category": "白色肉类"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "鱼切片腌制，酸菜炒香，加水煮汤",
+      "difficulty": "中等"
+    },
+    {
+      "id": "hb022",
+      "name": "干煸四季豆",
+      "cuisine": "湖北菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "咸香",
+        "secondary": ["微辣"],
+        "texture": "脆嫩"
+      },
+      "ingredients": {
+        "main": ["四季豆"],
+        "secondary": ["肉末"],
+        "seasoning": ["豆瓣酱", "蒜", "生抽", "糖"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类+豆类",
+        "vegetable_type": "豆荚类",
+        "color_category": "深色蔬菜"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "四季豆煸炒至表皮起皱，加调料炒匀",
+      "difficulty": "简单"
+    },
+    {
+      "id": "hb023",
+      "name": "炒三丝",
+      "cuisine": "湖北菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "咸鲜",
+        "secondary": ["清香"],
+        "texture": "脆嫩"
+      },
+      "ingredients": {
+        "main": ["胡萝卜丝", "青椒丝", "肉丝"],
+        "secondary": ["木耳丝"],
+        "seasoning": ["生抽", "盐", "料酒"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类",
+        "vegetable_type": "混合蔬菜",
+        "color_category": "颜色丰富"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "肉丝先炒熟，三丝快炒保持脆嫩",
+      "difficulty": "简单"
+    },
+    {
+      "id": "hb024",
+      "name": "凉拌藕片",
+      "cuisine": "湖北菜",
+      "meal_style": ["下酒菜"],
+      "flavor_profile": {
+        "primary": "酸甜",
+        "secondary": ["脆爽"],
+        "texture": "爽脆"
+      },
+      "ingredients": {
+        "main": ["莲藕"],
+        "secondary": ["红椒丝"],
+        "seasoning": ["醋", "糖", "盐", "香油", "蒜"]
+      },
+      "nutrition_tags": {
+        "protein_source": "植物蛋白",
+        "vegetable_type": "根茎类",
+        "color_category": "浅色蔬菜"
+      },
+      "cooking_pot": "无",
+      "key_steps": "藕片焯水后凉拌，酸甜爽脆",
+      "difficulty": "简单"
+    },
+    {
+      "id": "hb025",
+      "name": "莲藕排骨汤",
+      "cuisine": "湖北菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "鲜甜",
+        "secondary": ["清淡"],
+        "texture": "软糯"
+      },
+      "ingredients": {
+        "main": ["莲藕", "排骨"],
+        "secondary": ["红枣", "枸杞"],
+        "seasoning": ["盐", "胡椒粉"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类",
+        "vegetable_type": "根茎类",
+        "color_category": "浅色蔬菜"
+      },
+      "cooking_pot": "小汤锅",
+      "key_steps": "排骨焯水，藕切块，同炖1.5小时",
+      "difficulty": "简单"
+    },
+    {
+      "id": "sc001",
+      "name": "麻婆豆腐",
+      "cuisine": "川菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "麻辣",
+        "secondary": ["鲜香"],
+        "texture": "嫩滑"
+      },
+      "ingredients": {
+        "main": ["嫩豆腐"],
+        "secondary": ["肉末"],
+        "seasoning": ["豆瓣酱", "花椒", "辣椒", "蒜"]
+      },
+      "nutrition_tags": {
+        "protein_source": "豆类",
+        "vegetable_type": "豆制品",
+        "color_category": "浅色蔬菜"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "豆腐焯水，豆瓣酱炒出红油，加豆腐炖煮",
+      "difficulty": "简单"
+    },
+    {
+      "id": "sc002",
+      "name": "回锅肉",
+      "cuisine": "川菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "香辣",
+        "secondary": ["咸鲜"],
+        "texture": "软嫩"
+      },
+      "ingredients": {
+        "main": ["五花肉"],
+        "secondary": ["青椒", "蒜苗"],
+        "seasoning": ["豆瓣酱", "甜面酱", "生抽", "糖"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类",
+        "vegetable_type": "肉类",
+        "color_category": "红色肉类"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "五花肉煮后切片，回锅炒制加调料",
+      "difficulty": "简单"
+    },
+    {
+      "id": "sc003",
+      "name": "水煮鱼",
+      "cuisine": "川菜",
+      "meal_style": ["下酒菜"],
+      "flavor_profile": {
+        "primary": "麻辣",
+        "secondary": ["鲜香"],
+        "texture": "嫩滑"
+      },
+      "ingredients": {
+        "main": ["草鱼片"],
+        "secondary": ["豆芽", "白菜"],
+        "seasoning": ["辣椒", "花椒", "豆瓣酱"]
+      },
+      "nutrition_tags": {
+        "protein_source": "鱼类",
+        "vegetable_type": "鱼类",
+        "color_category": "白色肉类"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "鱼片腌制，菜打底，麻辣浇热油",
+      "difficulty": "中等"
+    },
+    {
+      "id": "sc005",
+      "name": "鱼香肉丝",
+      "cuisine": "川菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "鱼香",
+        "secondary": ["酸甜微辣"],
+        "texture": "滑嫩"
+      },
+      "ingredients": {
+        "main": ["猪肉丝", "冬笋丝"],
+        "secondary": ["胡萝卜丝", "木耳丝"],
+        "seasoning": ["泡椒", "糖", "醋", "生抽"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类",
+        "vegetable_type": "混合蔬菜",
+        "color_category": "颜色丰富"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "肉丝炒熟，鱼香汁调味，炒匀即可",
+      "difficulty": "简单"
+    },
+    {
+      "id": "sc007",
+      "name": "酸菜肉丝",
+      "cuisine": "川菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "酸辣",
+        "secondary": ["咸香"],
+        "texture": "滑嫩"
+      },
+      "ingredients": {
+        "main": ["猪肉丝", "酸菜"],
+        "secondary": ["红椒丝"],
+        "seasoning": ["辣椒", "花椒", "生抽", "糖"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类",
+        "vegetable_type": "蔬菜",
+        "color_category": "浅色蔬菜"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "肉丝炒熟，酸菜炒香，炒匀即可",
+      "difficulty": "简单"
+    },
+    {
+      "id": "xn002",
+      "name": "农家小炒肉",
+      "cuisine": "湘菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "咸香",
+        "secondary": ["微辣"],
+        "texture": "软嫩"
+      },
+      "ingredients": {
+        "main": ["五花肉", "青椒"],
+        "secondary": ["蒜"],
+        "seasoning": ["生抽", "老抽", "糖", "料酒"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类",
+        "vegetable_type": "肉类+蔬菜",
+        "color_category": "红色肉类"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "五花肉煸炒出油，青椒快炒，调味炒匀",
+      "difficulty": "简单"
+    },
+    {
+      "id": "xn004",
+      "name": "干锅茶树菇",
+      "cuisine": "湘菜",
+      "meal_style": ["下酒菜"],
+      "flavor_profile": {
+        "primary": "香辣",
+        "secondary": ["鲜香"],
+        "texture": "脆嫩"
+      },
+      "ingredients": {
+        "main": ["茶树菇", "腊肉"],
+        "secondary": ["青椒", "红椒"],
+        "seasoning": ["豆瓣酱", "辣椒", "蒜"]
+      },
+      "nutrition_tags": {
+        "protein_source": "菌类+肉类",
+        "vegetable_type": "菌类",
+        "color_category": "浅色蔬菜"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "茶树菇焯水，腊肉煸炒，干锅炒香",
+      "difficulty": "中等"
+    },
+    {
+      "id": "xn005",
+      "name": "口味虾",
+      "cuisine": "湘菜",
+      "meal_style": ["下酒菜"],
+      "flavor_profile": {
+        "primary": "麻辣",
+        "secondary": ["鲜香"],
+        "texture": "Q弹"
+      },
+      "ingredients": {
+        "main": ["小龙虾"],
+        "secondary": ["辣椒", "花椒", "蒜"],
+        "seasoning": ["豆瓣酱", "生抽", "糖"]
+      },
+      "nutrition_tags": {
+        "protein_source": "海鲜",
+        "vegetable_type": "海鲜",
+        "color_category": "海鲜类"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "小龙虾刷洗干净，麻辣爆炒15分钟",
+      "difficulty": "中等"
+    },
+    {
+      "id": "xn006",
+      "name": "湘西外婆菜",
+      "cuisine": "湘菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "酸辣",
+        "secondary": ["咸香"],
+        "texture": "脆嫩"
+      },
+      "ingredients": {
+        "main": ["腌菜", "肉末"],
+        "secondary": ["红椒", "青椒"],
+        "seasoning": ["辣椒", "蒜", "生抽"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类",
+        "vegetable_type": "蔬菜",
+        "color_category": "颜色丰富"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "肉末炒熟，腌菜炒香，炒匀即可",
+      "difficulty": "简单"
+    },
+    {
+      "id": "tc001",
+      "name": "西红柿鸡蛋",
+      "cuisine": "通用家常菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "酸甜",
+        "secondary": ["滑嫩"],
+        "texture": "嫩滑"
+      },
+      "ingredients": {
+        "main": ["西红柿", "鸡蛋"],
+        "secondary": ["葱"],
+        "seasoning": ["盐", "糖", "生抽"]
+      },
+      "nutrition_tags": {
+        "protein_source": "蛋类",
+        "vegetable_type": "茄果类",
+        "color_category": "深色蔬菜"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "鸡蛋炒熟盛出，西红柿炒出汁，回锅混合",
+      "difficulty": "简单"
+    },
+    {
+      "id": "tc002",
+      "name": "青椒肉丝",
+      "cuisine": "通用家常菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "咸鲜",
+        "secondary": ["微辣"],
+        "texture": "滑嫩"
+      },
+      "ingredients": {
+        "main": ["猪肉丝", "青椒"],
+        "secondary": ["红椒"],
+        "seasoning": ["生抽", "料酒", "盐", "淀粉"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类",
+        "vegetable_type": "瓜果类",
+        "color_category": "浅色蔬菜"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "肉丝用生抽、淀粉腌制，青椒切丝快炒",
+      "difficulty": "简单"
+    },
+    {
+      "id": "tc003",
+      "name": "蒜蓉菠菜",
+      "cuisine": "通用家常菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "蒜香",
+        "secondary": ["清淡"],
+        "texture": "软嫩"
+      },
+      "ingredients": {
+        "main": ["菠菜"],
+        "secondary": ["蒜"],
+        "seasoning": ["盐", "生抽"]
+      },
+      "nutrition_tags": {
+        "protein_source": "植物蛋白",
+        "vegetable_type": "叶菜类",
+        "color_category": "深色蔬菜"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "菠菜焯水去涩，蒜蓉炒制",
+      "difficulty": "简单"
+    },
+    {
+      "id": "tc004",
+      "name": "凉拌黄瓜",
+      "cuisine": "通用家常菜",
+      "meal_style": ["下酒菜"],
+      "flavor_profile": {
+        "primary": "清香",
+        "secondary": ["酸甜"],
+        "texture": "脆爽"
+      },
+      "ingredients": {
+        "main": ["黄瓜"],
+        "secondary": ["蒜"],
+        "seasoning": ["醋", "糖", "盐", "香油"]
+      },
+      "nutrition_tags": {
+        "protein_source": "植物蛋白",
+        "vegetable_type": "瓜果类",
+        "color_category": "浅色蔬菜"
+      },
+      "cooking_pot": "无",
+      "key_steps": "黄瓜拍碎拍断，凉拌即可",
+      "difficulty": "简单"
+    },
+    {
+      "id": "tc005",
+      "name": "冬瓜汤",
+      "cuisine": "通用家常菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "清淡",
+        "secondary": ["鲜甜"],
+        "texture": "软滑"
+      },
+      "ingredients": {
+        "main": ["冬瓜"],
+        "secondary": ["肉片", "虾米"],
+        "seasoning": ["盐", "胡椒粉"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类+海鲜",
+        "vegetable_type": "瓜果类",
+        "color_category": "浅色蔬菜"
+      },
+      "cooking_pot": "小汤锅",
+      "key_steps": "冬瓜切片，肉片腌制，煮汤调味",
+      "difficulty": "简单"
+    },
+    {
+      "id": "tc006",
+      "name": "紫菜蛋花汤",
+      "cuisine": "通用家常菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "鲜甜",
+        "secondary": ["清淡"],
+        "texture": "嫩滑"
+      },
+      "ingredients": {
+        "main": ["紫菜", "鸡蛋"],
+        "secondary": ["虾皮"],
+        "seasoning": ["盐", "香油", "葱"]
+      },
+      "nutrition_tags": {
+        "protein_source": "蛋类+海鲜",
+        "vegetable_type": "藻类",
+        "color_category": "深色蔬菜"
+      },
+      "cooking_pot": "小汤锅",
+      "key_steps": "紫菜泡发，鸡蛋打散，蛋花煮入汤中",
+      "difficulty": "简单"
+    },
+    {
+      "id": "tc007",
+      "name": "蒸蛋羹",
+      "cuisine": "通用家常菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "鲜嫩",
+        "secondary": ["清淡"],
+        "texture": "滑嫩"
+      },
+      "ingredients": {
+        "main": ["鸡蛋", "水"],
+        "secondary": ["虾皮", "葱"],
+        "seasoning": ["盐", "生抽", "香油"]
+      },
+      "nutrition_tags": {
+        "protein_source": "蛋类",
+        "vegetable_type": "蛋制品",
+        "color_category": "蛋类"
+      },
+      "cooking_pot": "蒸锅",
+      "key_steps": "鸡蛋加水1:1.5比例，蒸制10分钟",
+      "difficulty": "简单"
+    },
+    {
+      "id": "tc008",
+      "name": "红烧茄子",
+      "cuisine": "通用家常菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "咸甜",
+        "secondary": ["软糯"],
+        "texture": "软滑"
+      },
+      "ingredients": {
+        "main": ["茄子"],
+        "secondary": ["肉末", "青椒"],
+        "seasoning": ["生抽", "老抽", "糖", "蒜"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类+植物蛋白",
+        "vegetable_type": "茄果类",
+        "color_category": "深色蔬菜"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "茄子切块用盐腌水，红烧入味",
+      "difficulty": "简单"
+    },
+    {
+      "id": "tc009",
+      "name": "干煸豆角",
+      "cuisine": "通用家常菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "咸香",
+        "secondary": ["微辣"],
+        "texture": "干香"
+      },
+      "ingredients": {
+        "main": ["豆角"],
+        "secondary": ["肉末", "榨菜"],
+        "seasoning": ["生抽", "糖", "蒜"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类+豆类",
+        "vegetable_type": "豆荚类",
+        "color_category": "深色蔬菜"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "豆角煸炒至表皮起皱，加调料炒匀",
+      "difficulty": "简单"
+    },
+    {
+      "id": "tc010",
+      "name": "地三鲜",
+      "cuisine": "通用家常菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "咸鲜",
+        "secondary": ["软糯"],
+        "texture": "软滑"
+      },
+      "ingredients": {
+        "main": ["茄子", "土豆", "青椒"],
+        "secondary": ["蒜"],
+        "seasoning": ["生抽", "糖", "盐"]
+      },
+      "nutrition_tags": {
+        "protein_source": "植物蛋白",
+        "vegetable_type": "混合蔬菜",
+        "color_category": "颜色丰富"
+      },
+      "cooking_pot": "炒锅",
+      "key_steps": "食材分别过油，调料炒匀",
+      "difficulty": "简单"
+    },
+    {
+      "id": "tc011",
+      "name": "空气炸锅烤鸡翅",
+      "cuisine": "通用家常菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "咸香",
+        "secondary": ["微辣"],
+        "texture": "外酥里嫩"
+      },
+      "ingredients": {
+        "main": ["鸡翅中"],
+        "secondary": ["土豆", "洋葱"],
+        "seasoning": ["生抽", "料酒", "辣椒粉", "蒜粉", "黑胡椒"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类",
+        "vegetable_type": "根茎类+鳞茎类",
+        "color_category": "浅色蔬菜"
+      },
+      "cooking_pot": "空气炸锅",
+      "key_steps": "鸡翅腌制30分钟，200°C烤25分钟至金黄",
+      "difficulty": "简单"
+    },
+    {
+      "id": "tc012",
+      "name": "砂锅豆腐白菜",
+      "cuisine": "通用家常菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "咸鲜",
+        "secondary": ["清淡"],
+        "texture": "软嫩"
+      },
+      "ingredients": {
+        "main": ["北豆腐", "大白菜"],
+        "secondary": ["粉丝", "海带"],
+        "seasoning": ["生抽", "盐", "白胡椒粉", "香油"]
+      },
+      "nutrition_tags": {
+        "protein_source": "豆类",
+        "vegetable_type": "叶菜类+豆制品",
+        "color_category": "浅色蔬菜"
+      },
+      "cooking_pot": "电砂锅",
+      "key_steps": "白菜铺底，豆腐切片，小火慢炖30分钟",
+      "difficulty": "简单"
+    },
+    {
+      "id": "tc013",
+      "name": "平底锅煎三文鱼",
+      "cuisine": "通用家常菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "鲜",
+        "secondary": ["香"],
+        "texture": "嫩滑"
+      },
+      "ingredients": {
+        "main": ["三文鱼排"],
+        "secondary": ["芦笋", "小番茄"],
+        "seasoning": ["黄油", "盐", "黑胡椒", "柠檬"]
+      },
+      "nutrition_tags": {
+        "protein_source": "海鲜",
+        "vegetable_type": "茎菜类+茄果类",
+        "color_category": "颜色丰富"
+      },
+      "cooking_pot": "平底不粘煎炒锅",
+      "key_steps": "三文鱼皮朝下煎3分钟，翻面煎2分钟，配蔬菜快炒",
+      "difficulty": "简单"
+    },
+    {
+      "id": "tc014",
+      "name": "小汤锅炖排骨玉米",
+      "cuisine": "通用家常菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "咸鲜",
+        "secondary": ["清甜"],
+        "texture": "软烂"
+      },
+      "ingredients": {
+        "main": ["排骨", "玉米"],
+        "secondary": ["胡萝卜", "香菇"],
+        "seasoning": ["盐", "姜", "料酒", "白醋"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类",
+        "vegetable_type": "根茎类",
+        "color_category": "浅色蔬菜"
+      },
+      "cooking_pot": "小汤锅",
+      "key_steps": "排骨焯水去沫，慢炖1小时，加玉米再炖20分钟",
+      "difficulty": "简单"
+    },
+    {
+      "id": "tc015",
+      "name": "铁锅炖牛腩",
+      "cuisine": "通用家常菜",
+      "meal_style": ["下饭菜"],
+      "flavor_profile": {
+        "primary": "咸香",
+        "secondary": ["浓郁"],
+        "texture": "软烂"
+      },
+      "ingredients": {
+        "main": ["牛腩", "土豆"],
+        "secondary": ["胡萝卜", "洋葱", "西红柿"],
+        "seasoning": ["生抽", "老抽", "料酒", "八角", "桂皮"]
+      },
+      "nutrition_tags": {
+        "protein_source": "肉类",
+        "vegetable_type": "根茎类",
+        "color_category": "颜色丰富"
+      },
+      "cooking_pot": "铁锅炒锅",
+      "key_steps": "牛腩切块炒至焦黄，加调料炖1.5小时至软烂",
+      "difficulty": "中等"
+    }
+  ]
+}

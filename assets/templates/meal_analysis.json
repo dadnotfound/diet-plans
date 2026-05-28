@@ -1,0 +1,34 @@
+{
+  "status": "success",
+  "menu_theme": "初夏时令下饭菜",
+  "dishes": [
+    {
+      "name": "蒜苔炒肉丝",
+      "role": "主荤",
+      "pot": "炒锅",
+      "reasoning": "来自您的爱吃列表，咸鲜微辣，与蒸菜形成口感对比",
+      "key_tip": "肉丝用生抽、料酒腌制；蒜苔先煸炒微皱更香",
+      "flavor_profile": "咸鲜微辣，脆嫩",
+      "seasonal_note": "蒜苔为5月时令蔬菜"
+    }
+  ],
+  "nutrition_analysis": {
+    "protein_sources": ["猪肉", "鸡蛋"],
+    "vegetable_variety": ["茎叶类", "瓜果类"],
+    "macro_structure": {
+      "vegetable_ratio": "50%",
+      "dark_vegetable_ratio": "60%",
+      "assessment": "符合膳食指南"
+    },
+    "dietary_assessment": "荤素搭配合理，深色蔬菜充足，蛋白质来源多样",
+    "suggestions": []
+  },
+  "shopping_list": {
+    "main_ingredients": [
+      {"name": "猪里脊肉", "amount": 500},
+      {"name": "蒜苔", "amount": 300},
+      {"name": "苋菜", "amount": 300}
+    ],
+    "special_seasonings": ["生抽", "料酒", "豆瓣酱"]
+  }
+}
